@@ -3,7 +3,7 @@
 **ROS 2 Jazzy · Nav2 · Gazebo Harmonic**  
 Portfolio project by [Muhammad Ahmed](https://github.com/muhammadahmedajaz)
 
-[**Watch demo (45 sec)**](docs/media/warehouse-navigation-demo.mp4) · [**Screenshots**](docs/visual-tour.md) · [**Code and project files**](#project-files) · [**Test results**](#what-happened-in-the-tests) · [**Setup**](#run-the-simulation)
+[**Watch full walkthrough (10×)**](docs/media/warehouse-navigation-demo.mp4) · [**Screenshots**](docs/visual-tour.md) · [**Code and project files**](#project-files) · [**Test results**](#what-happened-in-the-tests) · [**Setup**](#run-the-simulation)
 
 A differential-drive robot navigates a simulated warehouse, delivers two loads to separate stations, and returns home. The project covers robot modeling, localization, navigation, mission sequencing, and repeatable testing.
 
@@ -15,9 +15,9 @@ A differential-drive robot navigates a simulated warehouse, delivers two loads t
 
 ## Watch the demo
 
-[![Play the 45-second Gazebo and RViz simulation demo](docs/media/warehouse-demo-poster.jpg)](docs/media/warehouse-navigation-demo.mp4)
+[![Play the full Gazebo and RViz simulation walkthrough at 10×](docs/media/warehouse-demo-poster.jpg)](docs/media/warehouse-navigation-demo.mp4)
 
-[**Watch or download the MP4**](docs/media/warehouse-navigation-demo.mp4). The 45-second demo uses the latest supplied simulator recording: warehouse movement, the RViz planning view, and the approach to a marked area. The closing figures come from the separate validation logs, not from this video.
+[**Watch or download the MP4**](docs/media/warehouse-navigation-demo.mp4). The full 7:24 recording plays at 10× in about 44 seconds, with no simulation sequences cut. The public version is muted and masks private desktop details. The closing figures come from separate validation logs.
 
 ## See the robot and navigation
 

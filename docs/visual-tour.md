@@ -1,6 +1,6 @@
 # Visual walkthrough
 
-[← Project overview](../README.md) · [Watch the 45-second demo](media/warehouse-navigation-demo.mp4) · [Mission controller](../warehouse_sim/scripts/mission_controller.py) · [Trial data](../warehouse_sim/results/10_validation/validation_summary.csv)
+[← Project overview](../README.md) · [Watch the full walkthrough at 10×](media/warehouse-navigation-demo.mp4) · [Mission controller](../warehouse_sim/scripts/mission_controller.py) · [Trial data](../warehouse_sim/results/10_validation/validation_summary.csv)
 
 These are original captures from the archived Gazebo and RViz simulation. Click any image to open its file. The screenshots show the environment and navigation tools; the five mission outcomes are documented separately in the trial logs.
 
