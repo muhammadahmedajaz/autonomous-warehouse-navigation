@@ -1,0 +1,496 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.11">
+  <model name="warehouse_robot">
+    <link name="base_link">
+      <inertial>
+        <pose>-0.0046206896551724136 0 0.016155172413793099 0 0 0</pose>
+        <mass>14.5</mass>
+        <inertia>
+          <ixx>0.26817407086206901</ixx>
+          <ixy>0</ixy>
+          <ixz>0.020273853448275859</ixz>
+          <iyy>0.65637698465517236</iyy>
+          <iyz>0</iyz>
+          <izz>0.83998641879310332</izz>
+        </inertia>
+      </inertial>
+      <collision name="base_link_collision">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.69999999999999996 0.44 0.10000000000000001</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="base_link_fixed_joint_lump__camera_post_link_collision_1">
+        <pose>0.33500000000000002 0 0.13500000000000001 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.17000000000000001</length>
+            <radius>0.012</radius>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="base_link_fixed_joint_lump__cargo_deck_link_collision_2">
+        <pose>0 0 0.065000000000000002 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.64000000000000001 0.44 0.029999999999999999</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="base_link_fixed_joint_lump__lidar_mast_link_collision_3">
+        <pose>-0.33500000000000002 0 0.23999999999999999 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.38</length>
+            <radius>0.014999999999999999</radius>
+          </cylinder>
+        </geometry>
+      </collision>
+      <visual name="base_link_visual">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.69999999999999996 0.44 0.10000000000000001</size>
+          </box>
+        </geometry>
+        <material>
+          <diffuse>0.275000006 0.275000006 0.3125 1</diffuse>
+          <ambient>0.275000006 0.275000006 0.3125 1</ambient>
+        </material>
+      </visual>
+      <visual name="base_link_fixed_joint_lump__camera_post_link_visual_1">
+        <pose>0.33500000000000002 0 0.13500000000000001 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.17000000000000001</length>
+            <radius>0.012</radius>
+          </cylinder>
+        </geometry>
+        <material>
+          <diffuse>0.6875 0.6875 0.724999964 1</diffuse>
+          <ambient>0.6875 0.6875 0.724999964 1</ambient>
+        </material>
+      </visual>
+      <visual name="base_link_fixed_joint_lump__camera_link_visual_2">
+        <pose>0.33500000000000002 0 0.245 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.059999999999999998 0.080000000000000002 0.050000000000000003</size>
+          </box>
+        </geometry>
+        <material>
+          <diffuse>0.099999994 0.099999994 0.125 1</diffuse>
+          <ambient>0.099999994 0.099999994 0.125 1</ambient>
+        </material>
+      </visual>
+      <visual name="base_link_fixed_joint_lump__cargo_deck_link_visual_3">
+        <pose>0 0 0.065000000000000002 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.64000000000000001 0.44 0.029999999999999999</size>
+          </box>
+        </geometry>
+        <material>
+          <diffuse>1 0.5625 0.0625 1</diffuse>
+          <ambient>1 0.5625 0.0625 1</ambient>
+        </material>
+      </visual>
+      <visual name="base_link_fixed_joint_lump__imu_link_visual_4">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.040000000000000001 0.040000000000000001 0.02</size>
+          </box>
+        </geometry>
+        <material>
+          <diffuse>0.125 0.81249994 0.3125 1</diffuse>
+          <ambient>0.125 0.81249994 0.3125 1</ambient>
+        </material>
+      </visual>
+      <visual name="base_link_fixed_joint_lump__lidar_mast_link_visual_5">
+        <pose>-0.33500000000000002 0 0.23999999999999999 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.38</length>
+            <radius>0.014999999999999999</radius>
+          </cylinder>
+        </geometry>
+        <material>
+          <diffuse>0.6875 0.6875 0.724999964 1</diffuse>
+          <ambient>0.6875 0.6875 0.724999964 1</ambient>
+        </material>
+      </visual>
+      <visual name="base_link_fixed_joint_lump__lidar_link_visual_6">
+        <pose>-0.33500000000000002 0 0.45000000000000001 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.040000000000000001</length>
+            <radius>0.050000000000000003</radius>
+          </cylinder>
+        </geometry>
+        <material>
+          <diffuse>0.099999994 0.349999994 0.9375 1</diffuse>
+          <ambient>0.099999994 0.349999994 0.9375 1</ambient>
+        </material>
+      </visual>
+      <sensor name="rgbd_camera_sensor" type="rgbd_camera">
+        <topic>/rgbd_camera</topic>
+        <update_rate>5</update_rate>
+        <camera>
+          <horizontal_fov>1.0469999999999999</horizontal_fov>
+          <image>
+            <width>320</width>
+            <height>240</height>
+          </image>
+          <clip>
+            <near>0.14999999999999999</near>
+            <far>8</far>
+          </clip>
+        </camera>
+        <always_on>true</always_on>
+        <pose>0.33500000000000002 0 0.245 0 0 0</pose>
+        <gz_frame_id>camera_link</gz_frame_id>
+      </sensor>
+      <sensor name="imu_sensor" type="imu">
+        <topic>/imu</topic>
+        <update_rate>50</update_rate>
+        <always_on>true</always_on>
+        <pose>0 0 0 0 0 0</pose>
+        <gz_frame_id>imu_link</gz_frame_id>
+        <imu />
+      </sensor>
+      <sensor name="lidar_sensor" type="gpu_lidar">
+        <topic>scan</topic>
+        <update_rate>10</update_rate>
+        <lidar>
+          <scan>
+            <horizontal>
+              <samples>360</samples>
+              <resolution>1</resolution>
+              <min_angle>-3.1415899999999999</min_angle>
+              <max_angle>3.1415899999999999</max_angle>
+            </horizontal>
+          </scan>
+          <range>
+            <min>0.10000000000000001</min>
+            <max>10</max>
+            <resolution>0.01</resolution>
+          </range>
+        </lidar>
+        <always_on>true</always_on>
+        <visualize>true</visualize>
+        <pose>-0.33500000000000002 0 0.45000000000000001 0 0 0</pose>
+        <gz_frame_id>lidar_link</gz_frame_id>
+      </sensor>
+    </link>
+    <joint name="front_left_wheel_joint" type="revolute">
+      <pose relative_to="base_link">0.27500000000000002 0.25 0 0 0 0</pose>
+      <parent>base_link</parent>
+      <child>front_left_wheel_link</child>
+      <axis>
+        <xyz>0 1 0</xyz>
+        <limit>
+          <lower>-inf</lower>
+          <upper>inf</upper>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name="front_left_wheel_link">
+      <pose relative_to="front_left_wheel_joint">0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>0 0 0 0 0 0</pose>
+        <mass>0.80000000000000004</mass>
+        <inertia>
+          <ixx>0.0014466699999999999</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>0.0025600000000000002</iyy>
+          <iyz>0</iyz>
+          <izz>0.0014466699999999999</izz>
+        </inertia>
+      </inertial>
+      <collision name="front_left_wheel_link_collision">
+        <pose>0 0 0 1.5708 0 0</pose>
+        <geometry>
+          <sphere>
+            <radius>0.08</radius>
+          </sphere>
+        </geometry>
+        <surface>
+          <friction>
+            <ode>
+              <mu>0.1</mu>
+              <mu2>1.0</mu2>
+              <fdir1>0 0 1</fdir1>
+              <slip1>0.035</slip1>
+              <slip2>0.0</slip2>
+            </ode>
+          </friction>
+        </surface>
+      </collision>
+      <visual name="front_left_wheel_link_visual">
+        <pose>0 0 0 1.5708 0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.050000000000000003</length>
+            <radius>0.080000000000000002</radius>
+          </cylinder>
+        </geometry>
+        <material>
+          <diffuse>0.049999997 0.049999997 0.049999997 1</diffuse>
+          <ambient>0.049999997 0.049999997 0.049999997 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <joint name="front_right_wheel_joint" type="revolute">
+      <pose relative_to="base_link">0.27500000000000002 -0.25 0 0 0 0</pose>
+      <parent>base_link</parent>
+      <child>front_right_wheel_link</child>
+      <axis>
+        <xyz>0 1 0</xyz>
+        <limit>
+          <lower>-inf</lower>
+          <upper>inf</upper>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name="front_right_wheel_link">
+      <pose relative_to="front_right_wheel_joint">0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>0 0 0 0 0 0</pose>
+        <mass>0.80000000000000004</mass>
+        <inertia>
+          <ixx>0.0014466699999999999</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>0.0025600000000000002</iyy>
+          <iyz>0</iyz>
+          <izz>0.0014466699999999999</izz>
+        </inertia>
+      </inertial>
+      <collision name="front_right_wheel_link_collision">
+        <pose>0 0 0 1.5708 0 0</pose>
+        <geometry>
+          <sphere>
+            <radius>0.08</radius>
+          </sphere>
+        </geometry>
+        <surface>
+          <friction>
+            <ode>
+              <mu>0.1</mu>
+              <mu2>1.0</mu2>
+              <fdir1>0 0 1</fdir1>
+              <slip1>0.035</slip1>
+              <slip2>0.0</slip2>
+            </ode>
+          </friction>
+        </surface>
+      </collision>
+      <visual name="front_right_wheel_link_visual">
+        <pose>0 0 0 1.5708 0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.050000000000000003</length>
+            <radius>0.080000000000000002</radius>
+          </cylinder>
+        </geometry>
+        <material>
+          <diffuse>0.049999997 0.049999997 0.049999997 1</diffuse>
+          <ambient>0.049999997 0.049999997 0.049999997 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <joint name="rear_left_wheel_joint" type="revolute">
+      <pose relative_to="base_link">-0.27500000000000002 0.25 0 0 0 0</pose>
+      <parent>base_link</parent>
+      <child>rear_left_wheel_link</child>
+      <axis>
+        <xyz>0 1 0</xyz>
+        <limit>
+          <lower>-inf</lower>
+          <upper>inf</upper>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name="rear_left_wheel_link">
+      <pose relative_to="rear_left_wheel_joint">0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>0 0 0 0 0 0</pose>
+        <mass>0.80000000000000004</mass>
+        <inertia>
+          <ixx>0.0014466699999999999</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>0.0025600000000000002</iyy>
+          <iyz>0</iyz>
+          <izz>0.0014466699999999999</izz>
+        </inertia>
+      </inertial>
+      <collision name="rear_left_wheel_link_collision">
+        <pose>0 0 0 1.5708 0 0</pose>
+        <geometry>
+          <sphere>
+            <radius>0.08</radius>
+          </sphere>
+        </geometry>
+        <surface>
+          <friction>
+            <ode>
+              <mu>0.1</mu>
+              <mu2>1.0</mu2>
+              <fdir1>0 0 1</fdir1>
+              <slip1>0.035</slip1>
+              <slip2>0.0</slip2>
+            </ode>
+          </friction>
+        </surface>
+      </collision>
+      <visual name="rear_left_wheel_link_visual">
+        <pose>0 0 0 1.5708 0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.050000000000000003</length>
+            <radius>0.080000000000000002</radius>
+          </cylinder>
+        </geometry>
+        <material>
+          <diffuse>0.049999997 0.049999997 0.049999997 1</diffuse>
+          <ambient>0.049999997 0.049999997 0.049999997 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <joint name="rear_right_wheel_joint" type="revolute">
+      <pose relative_to="base_link">-0.27500000000000002 -0.25 0 0 0 0</pose>
+      <parent>base_link</parent>
+      <child>rear_right_wheel_link</child>
+      <axis>
+        <xyz>0 1 0</xyz>
+        <limit>
+          <lower>-inf</lower>
+          <upper>inf</upper>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name="rear_right_wheel_link">
+      <pose relative_to="rear_right_wheel_joint">0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>0 0 0 0 0 0</pose>
+        <mass>0.80000000000000004</mass>
+        <inertia>
+          <ixx>0.0014466699999999999</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>0.0025600000000000002</iyy>
+          <iyz>0</iyz>
+          <izz>0.0014466699999999999</izz>
+        </inertia>
+      </inertial>
+      <collision name="rear_right_wheel_link_collision">
+        <pose>0 0 0 1.5708 0 0</pose>
+        <geometry>
+          <sphere>
+            <radius>0.08</radius>
+          </sphere>
+        </geometry>
+        <surface>
+          <friction>
+            <ode>
+              <mu>0.1</mu>
+              <mu2>1.0</mu2>
+              <fdir1>0 0 1</fdir1>
+              <slip1>0.035</slip1>
+              <slip2>0.0</slip2>
+            </ode>
+          </friction>
+        </surface>
+      </collision>
+      <visual name="rear_right_wheel_link_visual">
+        <pose>0 0 0 1.5708 0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.050000000000000003</length>
+            <radius>0.080000000000000002</radius>
+          </cylinder>
+        </geometry>
+        <material>
+          <diffuse>0.049999997 0.049999997 0.049999997 1</diffuse>
+          <ambient>0.049999997 0.049999997 0.049999997 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <plugin name="gz::sim::systems::DiffDrive" filename="gz-sim-diff-drive-system">
+      <left_joint>front_left_wheel_joint</left_joint>
+      <left_joint>rear_left_wheel_joint</left_joint>
+      <right_joint>front_right_wheel_joint</right_joint>
+      <right_joint>rear_right_wheel_joint</right_joint>
+      <wheel_separation>0.50</wheel_separation>
+      <wheel_radius>0.08</wheel_radius>
+      <topic>/cmd_vel</topic>
+      <odom_publish_frequency>20</odom_publish_frequency>
+      <frame_id>odom</frame_id>
+      <child_frame_id>base_link</child_frame_id>
+    </plugin>
+    <plugin name="gz::sim::systems::JointStatePublisher" filename="gz-sim-joint-state-publisher-system">
+      <topic>/model/warehouse_robot/joint_state</topic>
+      <joint_name>front_left_wheel_joint</joint_name>
+      <joint_name>front_right_wheel_joint</joint_name>
+      <joint_name>rear_left_wheel_joint</joint_name>
+      <joint_name>rear_right_wheel_joint</joint_name>
+    </plugin>
+    <frame name="camera_joint" attached_to="camera_post_link">
+      <pose>0 0 0.11 0 0 0</pose>
+    </frame>
+    <frame name="camera_link" attached_to="camera_joint">
+      <pose>0 0 0 0 0 0</pose>
+    </frame>
+    <frame name="camera_post_joint" attached_to="base_link">
+      <pose>0.33500000000000002 0 0.13500000000000001 0 0 0</pose>
+    </frame>
+    <frame name="camera_post_link" attached_to="camera_post_joint">
+      <pose>0 0 0 0 0 0</pose>
+    </frame>
+    <frame name="cargo_deck_joint" attached_to="base_link">
+      <pose>0 0 0.065000000000000002 0 0 0</pose>
+    </frame>
+    <frame name="cargo_deck_link" attached_to="cargo_deck_joint">
+      <pose>0 0 0 0 0 0</pose>
+    </frame>
+    <frame name="imu_joint" attached_to="base_link">
+      <pose>0 0 0 0 0 0</pose>
+    </frame>
+    <frame name="imu_link" attached_to="imu_joint">
+      <pose>0 0 0 0 0 0</pose>
+    </frame>
+    <frame name="lidar_joint" attached_to="lidar_mast_link">
+      <pose>0 0 0.20999999999999999 0 0 0</pose>
+    </frame>
+    <frame name="lidar_link" attached_to="lidar_joint">
+      <pose>0 0 0 0 0 0</pose>
+    </frame>
+    <frame name="lidar_mast_joint" attached_to="base_link">
+      <pose>-0.33500000000000002 0 0.23999999999999999 0 0 0</pose>
+    </frame>
+    <frame name="lidar_mast_link" attached_to="lidar_mast_joint">
+      <pose>0 0 0 0 0 0</pose>
+    </frame>
+  </model>
+</sdf>

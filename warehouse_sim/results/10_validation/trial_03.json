@@ -1,0 +1,97 @@
+{
+  "trial": "trial_03",
+  "success": true,
+  "navigation_legs": [
+    {
+      "name": "Delivery A",
+      "action_status": 4,
+      "success": true,
+      "wall_time_s": 210.00734083499992,
+      "feedback": {
+        "recoveries": 0,
+        "x": 11.074754227858167,
+        "y": 0.06218730827225667,
+        "navigation_time_s": 43.813
+      },
+      "world_pose": {
+        "x": 5.64844,
+        "y": -0.0021,
+        "z": 0.08,
+        "yaw": 0.003792
+      },
+      "physical_goal_error_m": 0.0484854988630624,
+      "feedback_goal_error_m": 0.08881761248312046
+    },
+    {
+      "name": "Delivery B",
+      "action_status": 4,
+      "success": true,
+      "wall_time_s": 60.55605814299997,
+      "feedback": {
+        "recoveries": 0,
+        "x": 11.022877743371833,
+        "y": 2.3697303980939495,
+        "navigation_time_s": 13.631
+      },
+      "world_pose": {
+        "x": 5.52012,
+        "y": 2.36387,
+        "z": 0.08,
+        "yaw": 1.58073
+      },
+      "physical_goal_error_m": 0.11106390637826526,
+      "feedback_goal_error_m": 0.09312353177400583
+    },
+    {
+      "name": "Return Home",
+      "action_status": 4,
+      "success": true,
+      "wall_time_s": 255.39390073899995,
+      "feedback": {
+        "recoveries": 0,
+        "x": -0.06706129366617292,
+        "y": -0.11265765353040672,
+        "navigation_time_s": 55.109
+      },
+      "world_pose": {
+        "x": -5.64261,
+        "y": -0.050684,
+        "z": 0.08,
+        "yaw": 0.047338
+      },
+      "physical_goal_error_m": 0.06621540573008716,
+      "feedback_goal_error_m": 0.094215330489917
+    }
+  ],
+  "cargo_events": [
+    {
+      "event": "loaded_both",
+      "payload_kg": 2,
+      "sim_time": 975.728
+    },
+    {
+      "event": "unloaded_cargo_A",
+      "position": {
+        "x": 6.15,
+        "y": -0.85,
+        "z": 0.09993,
+        "yaw": 0.0
+      },
+      "sim_time": 1030.884
+    },
+    {
+      "event": "unloaded_cargo_B",
+      "position": {
+        "x": 6.35,
+        "y": 2.95,
+        "z": 0.099925,
+        "yaw": 0.0
+      },
+      "sim_time": 1051.532
+    }
+  ],
+  "failure": null,
+  "mission_sim_time_s": 135.10000000000002,
+  "mission_wall_time_s": 650.4994598730009,
+  "total_recoveries": 0
+}

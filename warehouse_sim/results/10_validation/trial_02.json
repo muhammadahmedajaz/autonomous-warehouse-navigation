@@ -1,0 +1,67 @@
+{
+  "trial": "trial_02",
+  "success": false,
+  "navigation_legs": [
+    {
+      "name": "Delivery A",
+      "action_status": 4,
+      "success": true,
+      "wall_time_s": 160.7283617159992,
+      "feedback": {
+        "recoveries": 0,
+        "x": 11.062086327748494,
+        "y": 0.037526441843371144,
+        "navigation_time_s": 42.835
+      },
+      "world_pose": {
+        "x": 5.6789,
+        "y": -0.011768,
+        "z": 0.08,
+        "yaw": -0.025768
+      },
+      "physical_goal_error_m": 0.07977277620842838,
+      "feedback_goal_error_m": 0.09075381177045988
+    },
+    {
+      "name": "Delivery B",
+      "action_status": 4,
+      "success": true,
+      "wall_time_s": 49.172720210999614,
+      "feedback": {
+        "recoveries": 0,
+        "x": 11.018110007142008,
+        "y": 2.368815924278151,
+        "navigation_time_s": 13.652
+      },
+      "world_pose": {
+        "x": 5.53287,
+        "y": 2.35173,
+        "z": 0.08,
+        "yaw": 1.61209
+      },
+      "physical_goal_error_m": 0.12854738348173417,
+      "feedback_goal_error_m": 0.09296509035079491
+    }
+  ],
+  "cargo_events": [
+    {
+      "event": "loaded_both",
+      "payload_kg": 2,
+      "sim_time": 718.72
+    },
+    {
+      "event": "unloaded_cargo_A",
+      "position": {
+        "x": 6.15,
+        "y": -0.85,
+        "z": 0.09992,
+        "yaw": 0.0
+      },
+      "sim_time": 772.336
+    }
+  ],
+  "failure": "Cannot read pose of cargo_B",
+  "mission_sim_time_s": 77.582,
+  "mission_wall_time_s": 298.275180699,
+  "total_recoveries": 0
+}

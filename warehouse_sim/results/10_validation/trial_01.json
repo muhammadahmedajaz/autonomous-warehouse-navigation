@@ -1,0 +1,37 @@
+{
+  "trial": "trial_01",
+  "success": false,
+  "navigation_legs": [
+    {
+      "name": "Delivery A",
+      "action_status": 4,
+      "success": true,
+      "wall_time_s": 148.9091024010013,
+      "feedback": {
+        "recoveries": 0,
+        "x": 11.080588767564826,
+        "y": 0.04899208729086502,
+        "navigation_time_s": 42.667
+      },
+      "world_pose": {
+        "x": 5.64991,
+        "y": -0.004491,
+        "z": 0.08,
+        "yaw": -0.034928
+      },
+      "physical_goal_error_m": 0.05011164715911917,
+      "feedback_goal_error_m": 0.07728765222569206
+    }
+  ],
+  "cargo_events": [
+    {
+      "event": "loaded_both",
+      "payload_kg": 2,
+      "sim_time": 562.059
+    }
+  ],
+  "failure": "Robot is not confirmed stationary",
+  "mission_sim_time_s": 61.469999999999914,
+  "mission_wall_time_s": 204.92676158500035,
+  "total_recoveries": 0
+}
