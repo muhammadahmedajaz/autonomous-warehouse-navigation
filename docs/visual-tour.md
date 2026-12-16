@@ -1,6 +1,6 @@
 # Visual walkthrough
 
-[← Project overview](../README.md) · [Watch the 28-second demo](media/warehouse-navigation-demo.mp4) · [Mission controller](../warehouse_sim/scripts/mission_controller.py) · [Trial data](../warehouse_sim/results/10_validation/validation_summary.csv)
+[← Project overview](../README.md) · [Watch the 45-second demo](media/warehouse-navigation-demo.mp4) · [Mission controller](../warehouse_sim/scripts/mission_controller.py) · [Trial data](../warehouse_sim/results/10_validation/validation_summary.csv)
 
 These are original captures from the archived Gazebo and RViz simulation. Click any image to open its file. The screenshots show the environment and navigation tools; the five mission outcomes are documented separately in the trial logs.
 
@@ -45,3 +45,9 @@ Live simulated LiDAR returns overlaid on the navigation view in RViz.
 [![Robot at floor level](media/07-robot-in-aisle.jpg)](media/07-robot-in-aisle.jpg)
 
 A closer Gazebo view of the robot platform beside the warehouse racks.
+
+## Warehouse layout
+
+[![Overhead warehouse layout](media/08-warehouse-layout.jpg)](media/08-warehouse-layout.jpg)
+
+An overhead Gazebo view shows the aisles, storage racks, and designated floor areas.
